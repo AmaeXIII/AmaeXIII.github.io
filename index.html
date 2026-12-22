@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа по информатике</title>
+    <link rel="stylesheet" href="style.css"> 
+    <script type="text/javascript" src="app.js" defer=""></script>
+
+</head>
+<body>
+
+  <header>
+
+    <div class="logo">
+        <img src="img/logo.jpg">
+    </div>
+
+    <h1 class="site-title">+++ Лабораторная номер 5 +++</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#section1">Обо мне</a></li>
+            <li><a href="#section2">Красивые картинки</a></li>
+            <li><a href="#section3">Обратная связь</a></li>
+        </ul>
+    </nav>
+
+  </header>
+
+  <div class="current-section-card" aria-live="polite">
+    <span>Сейчас:</span>
+    <strong id="current-section-name">Обо мне</strong>
+  </div>
+
+  <nav class="section-dots" aria-label="Навигация по разделам">
+    <a href="#section1" class="section-dot active" data-section-title="Обо мне" aria-label="Обо мне" aria-current="true"></a>
+    <a href="#section2" class="section-dot" data-section-title="Красивые картинки" aria-label="Красивые картинки"></a>
+    <a href="#section3" class="section-dot" data-section-title="Обратная связь" aria-label="Обратная связь"></a>
+  </nav>
+    
+
+
+    <div class="slider-container">
+        <div class="slider">
+          <img src="img/1.jpg" onclick="openFullscreenImage(this)">
+          <img src="img/2.jpg" onclick="openFullscreenImage(this)">
+          <img src="img/3.jpg" onclick="openFullscreenImage(this)">
+          <img src="img/4.jpg" onclick="openFullscreenImage(this)">
+        </div>
+        <button class="prev-button" aria-label="Посмотреть предыдущий слайд">&lt;</button>
+        <button class="next-button" aria-label="Посмотреть следующий слайд">&gt;</button>
+        <div class="slider-counter" aria-live="polite">1 / 4</div>
+    </div>
+
+    <section id="section1">
+
+      <div class="text_o_nas">
+        <h1>Обо мне:</h1>
+        <p>Меня зовут Кирюха Зайцев, я нормальный парень, увлекаюсь играми, программирую по-тихоньку, хочу плюсики по информатике
+        </p>
+        <p>Также я люблю путешествовать, мне нравится Геленджик, там круто. Мне нравит спать, на кровати особенно
+        </p>
+        <p>Хочу отучиться хорошо, сдать все экзамены, получить АВТОМАТ ПО ИНФОРМАТИКЕ, или хотя бы много плюсиков, чтобы легко сдать зачет,пожалуйста...
+        </p>
+      </div>
+    </section>
+
+
+    <section id="section2">
+      
+      <div class="column-container">
+
+        <div class="column">
+            <h2>Парк</h2>
+            <img src="img/5.jpg" class="pic" onclick="openFullscreenImage(this)">
+            <p>Вот колесо обозрения такое</p>
+        </div>
+
+        <div class="column">
+            <h2>Пальмы</h2>
+            <img src="img/6.jpg" class="pic" onclick="openFullscreenImage(this)">
+            <p>Вот пальмы крутые</p>
+        </div>
+
+        <div class="column">
+            <h2>Скамейки</h2>
+            <img src="img/7.jpg" class="pic" onclick="openFullscreenImage(this)">
+            <p>Вот скамейки стоят на улице </p>
+        </div>
+        
+        <div class="column">
+            <h2>Отель</h2>
+            <img id='pic8' src="img/8.jpg" class="pic" onclick="openFullscreenImage(this)">
+            <p>Вот отель бассейн тут горы лукшери все
+              </p>
+        </div>
+
+      </div>
+
+    
+
+    <div id="fullscreen-container" class="hidden">
+      <span class="close-button" onclick="closeFullscreenImage()">&times;</span>
+      <img src="" alt="Полноэкранное изображение" id="fullscreen-image">
+    </div>
+
+    </section>
+
+    <section id="section3">
+
+    <form class="obratnuj-zvonok" autocomplete="off" /*action='email.php'*/ method='post'>
+        <div class="form-zvonok"> 
+          
+          <div>
+            <label>Имя <span>*</span></label>
+            <input type='text' name='name' required></div>
+          <div>
+            <label>Номер телефона (с кодом) <span>*</span></label>
+            <input type='text' name='phone' required></div>
+          <div>
+            <label>Сообщение</label>
+            <input type='text' name='message'>
+          </div>
+
+          <div>
+            <label>Введите текст с картинки<span>*</span></label>
+            <input type='text' name='capcha' required>
+          </div>
+          <img src="img/capcha.jpg" class="pic">
+          <input class="bot-send-mail" type='submit' value='Послать заявку'>
+        </div>
+    </form>
+
+    </section>
+
+    <button id="scrollToTopButton">Вверх</button>
+
+
+</body>
+</html>

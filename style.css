@@ -1,0 +1,434 @@
+/* Стили для шапки */
+header {
+  background-color: #5a665a;
+  color: #EEE9C1;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  width: 90px;
+  height: 90px;
+  margin: auto 10px;
+}
+
+.logo h1 {
+  font-size: 24px;
+  margin: 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #A3530C;
+  margin: 0 20px; /* Расстояние между линией и меню */
+  height: 1px;
+  flex-grow: 1; /* Равномерное распределение пространства между логотипом и меню */
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+nav li {
+  margin-right: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #EEE9C1;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #fff4a0;
+}
+
+body {
+  /* Основной цвет фона */
+  background: linear-gradient(
+        160deg,
+        #8CA28D,
+        #313831
+    );
+
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 85%; 
+  margin-left:auto; 
+  margin-right:auto;
+
+}
+
+
+
+/* Стили для названия сайта */
+.site-title {
+  text-align: right;
+  opacity: 0; /* Начальная прозрачность: 0 */
+  animation: fadeInUp 1.5s ease-out forwards; /* Применение анимации */
+}
+
+/* Анимация */
+@keyframes fadeInUp {
+  from {
+      opacity: 0;
+      transform: translateY(20px); /* Двигаем название вниз */
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0); /* Возвращаем название в исходное положение */
+  }
+}
+
+
+
+
+/* Стили слайдера */
+.page-title {
+    text-align: center;
+  }
+  
+.slider-container {
+  position: relative;
+  width: 80%;
+  height: 400px;
+  margin: 0px auto;
+  overflow: hidden;
+}
+  
+.slider {
+  display: flex;
+  height: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+  
+.slider img {
+  flex: 0 0 100%;
+  width: 100%;
+  height: calc(100% + 40px);
+  object-fit: cover;
+  transform: translateY(20px);
+  border-radius:10px;
+}
+  
+.prev-button, .next-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  background-color: transparent;
+  border: none;
+  font-size: 24px;
+  color: #000;
+}
+  
+.prev-button {
+  left: 10px;
+}
+  
+.next-button {
+  right: 10px;
+}
+
+.slider-counter {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  padding: 5px 12px;
+  color: #EEE9C1;
+  background: rgba(51, 51, 51, 0.82);
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: bold;
+  pointer-events: none;
+  margin-top:10px
+}
+
+.slider-container:focus-visible {
+  outline: 3px solid #ff6600;
+  outline-offset: 4px;
+}
+
+/* Стили текста о нас */
+.text_o_nas{
+  color: #EEE9C1;
+  width:80%;
+  font-size:18px;
+  text-align:center; 
+  font-family:Verdana, Geneva, sans-serif;
+  margin-left:auto; 
+  margin-right:auto;  
+}
+
+/* Стили галереи */
+.column-container {
+  display: flex; /* Размещение элементов в строку */
+  align-items: flex-start;
+  justify-content: space-between; /* Распределение пространства между колонками */
+  color: #EEE9C1;
+}
+
+
+.pic {
+  width: 100%;
+  height: 50%;
+  
+}
+
+.column .pic {
+  height: 400px;
+  object-fit: cover;
+
+}
+
+
+
+/* Стили для каждой колонки */
+.column {
+  flex: 1; /* Равномерное распределение ширины между колонками */
+  margin: 10px; /* Отступ между колонками */
+  padding: 10px; /* Внутренний отступ внутри каждой колонки */
+  padding-bottom:0px;
+  border: 2px solid #A3530C; /* Граница для каждой колонки */
+  border-radius: 8px;
+  background: #5a665a;
+}
+
+
+
+/* Стили обратной связи */
+.obratnuj-zvonok{
+	width: 100%;
+	max-width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+.form-zvonok{
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	padding: 0 20px;
+	box-sizing: border-box;
+  color: #EEE9C1;
+}
+.form-zvonok div{
+	padding: 15px 0;
+}
+.bot-send-mail{
+	box-sizing: border-box;
+	width: 100%;
+}
+.form-zvonok label,.form-zvonok input{
+	display: block;
+	width: 100%;
+	box-sizing: border-box;
+}
+.form-zvonok label{
+	margin-bottom: 5px;
+	font-weight: bold;
+
+}
+.form-zvonok input{
+	padding: 10px 15px;
+	margin-top: 10px;
+  color: #EEE9C1;
+  background-color: #5a665a;
+  border: 2px #A3530C solid;
+  border-radius:6px;
+}
+.form-zvonok label span{
+	color: red;
+}
+.form-zvonok .bot-send-mail{
+	padding: 15px;
+	margin-top: 10px;
+	background: none;
+	text-transform: uppercase;
+	color: #EEE9C1;
+	font-weight: bold;
+	background-color: #5a665a;
+	cursor: pointer;
+	border: 3px #A3530C solid;
+	border-radius: 5px;
+}
+.form-zvonok .bot-send-mail:hover{
+	color: #EEE9C1;
+	background-color: #292e29;
+}
+ 
+/* Стили контактов */
+footer {
+  background-color: #5a665a; /* Цвет фона */
+  color: #EEE9C1; /* Цвет текста */
+  padding: 10px 0;
+  text-align: center;
+  width:100%;
+}
+
+.social-icons {
+  font-size: 12; /* Убираем междустрочный интервал для иконок */
+}
+
+.social-icon {
+  display: inline-block;
+  margin-right: 10px; /* Расстояние между иконками */
+}
+
+/* Стили для иконок (размер и цвет) */
+.social-icon img {
+  width: 32px; /* Ширина иконки */
+  height: 32px; /* Высота иконки */
+  vertical-align: middle; /* Центрирование иконки по вертикали */
+}
+
+/* Стили для ссылок (при наведении) */
+.social-icon a {
+  color: #EEE9C1; /* Цвет ссылки */
+  text-decoration: none; /* Убираем подчеркивание ссылки */
+  transition: color 0.3s; /* Плавное изменение цвета при наведении */
+}
+
+.social-icon a:hover {
+  color: #EEE9C1; /* Цвет ссылки при наведении */
+}
+
+
+
+/* Стили для контейнера полноэкранного изображения */
+#fullscreen-container {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #5a665a;
+  z-index: 999;
+  text-align: center;
+}
+
+
+
+#fullscreen-image {
+  max-width: 90%;
+  max-height: 90%;
+  margin: auto;
+  display: block;
+  position: relative;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Стили для кнопки закрытия */
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 30px;
+  color: #EEE9C1;
+  cursor: pointer;
+}
+
+/* Стили для кнопки "Наверх" */
+#scrollToTopButton {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  padding: 10px 20px;
+  background-color: #5a665a; /* Цвет фона кнопки */
+  color: #EEE9C1; /* Цвет текста кнопки */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#scrollToTopButton:hover {
+  color:#fff187;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 30px;
+}
+
+.current-section-card {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 998;
+  display: flex;
+  flex-direction: column;
+  min-width: 150px;
+  padding: 10px 14px;
+  color: #EEE9C1;
+  background: #5a665a;
+  border-left: 4px solid #A3530C;
+  border-radius: 5px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.current-section-card span {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.current-section-card strong {
+  margin-top: 2px;
+  font-size: 15px;
+}
+
+.section-dots {
+  position: fixed;
+  right: 18px;
+  top: 50%;
+  z-index: 998;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transform: translateY(-50%);
+  padding: 10px 7px;
+  background: rgba(51, 51, 51, 0.72);
+  border-radius: 20px;
+}
+
+.section-dot {
+  width: 12px;
+  height: 12px;
+  background: #EEE9C1;
+  border: 2px solid #A3530C;
+  border-radius: 50%;
+  opacity: 0.65;
+  transition: transform 0.2s, background-color 0.2s, opacity 0.2s;
+}
+
+.section-dot:hover,
+.section-dot.active {
+  background: #b1611c;
+  opacity: 1;
+  transform: scale(1.25);
+}
+
+@media (max-width: 700px) {
+  .current-section-card {
+    left: 10px;
+    bottom: 10px;
+  }
+
+  .section-dots {
+    right: 8px;
+  }
+}
